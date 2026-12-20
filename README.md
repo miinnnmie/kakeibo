@@ -10,3 +10,5 @@
 
 - [tesseract.js](https://github.com/naptha/tesseract.js) / [tesseract.js-core](https://github.com/naptha/tesseract.js-core)（Apache License 2.0）
 - [@tesseract.js-data/jpn](https://github.com/naptha/tessdata)（日本語の認識データ、MIT）
+
+画面の絵には [Tabler Icons](https://github.com/tabler/tabler-icons)（MIT）を使っています。
